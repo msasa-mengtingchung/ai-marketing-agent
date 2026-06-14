@@ -1,0 +1,12 @@
+venv/
+.env
+pycache/
+*.pyc
+memory.json
+.vscode/
+.idea/
+.pytest_cache/
+dist/
+build/
+*.log
+.DS_Store
